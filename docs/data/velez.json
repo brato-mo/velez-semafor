@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-11-27T15:25:14Z",
-  "lastChangeText": "Nova vijest: NAJAVA: Duel starih rivala na stadionu Rođeni",
-  "lastCheck": "2026-11-28T14:03:46Z"
+  "lastChange": "2026-11-28T21:40:14Z",
+  "lastChangeText": "Nova vijest: IZVJEŠTAJ: Tatar za tri važna boda Rođenih",
+  "lastCheck": "2026-11-28T21:40:14Z"
  },
  "news": [
+  {
+   "id": "fkvelez-izvjestaj-i-tatar-za-tri-vazna-boda-rodjenih",
+   "club": "fk",
+   "kind": "izvještaj",
+   "date": "2026-11-28",
+   "title": "IZVJEŠTAJ: Tatar za tri važna boda Rođenih",
+   "summary": "",
+   "url": "https://fkvelez.ba/izvjestaj-i-tatar-za-tri-vazna-boda-rodjenih/",
+   "source": "fkvelez.ba",
+   "added": "2026-11-28T21:40:14Z"
+  },
   {
    "id": "fkvelez-najava-duel-starih-rivala-na-stadionu-rodjeni-4",
    "club": "fk",
