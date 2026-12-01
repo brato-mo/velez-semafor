@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-11-28T21:40:14Z",
-  "lastChangeText": "Nova vijest: IZVJEŠTAJ: Tatar za tri važna boda Rođenih",
-  "lastCheck": "2026-11-30T23:42:39Z"
+  "lastChange": "2026-12-01T12:16:11Z",
+  "lastChangeText": "Nova vijest: NAJAVA: Rođeni putuju na Koševo po novi pozitivan rezultat",
+  "lastCheck": "2026-12-01T12:16:11Z"
  },
  "news": [
+  {
+   "id": "fkvelez-najava-rodjeni-putuju-na-kosevo-po-novi-pozitivan-rezultat",
+   "club": "fk",
+   "kind": "najava",
+   "date": "2026-12-01",
+   "title": "NAJAVA: Rođeni putuju na Koševo po novi pozitivan rezultat",
+   "summary": "",
+   "url": "https://fkvelez.ba/najava-rodjeni-putuju-na-kosevo-po-novi-pozitivan-rezultat/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-01T12:16:11Z"
+  },
   {
    "id": "fkvelez-izvjestaj-i-tatar-za-tri-vazna-boda-rodjenih",
    "club": "fk",
