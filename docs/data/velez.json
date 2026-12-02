@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-01T12:16:11Z",
-  "lastChangeText": "Nova vijest: NAJAVA: Rođeni putuju na Koševo po novi pozitivan rezultat",
-  "lastCheck": "2026-12-01T12:16:11Z"
+  "lastChange": "2026-12-02T11:00:38Z",
+  "lastChangeText": "Nova vijest: Fudbalski klub Velež i kompanija MrBit potpisali trogodišnji ugovor o saradnji",
+  "lastCheck": "2026-12-02T11:00:38Z"
  },
  "news": [
+  {
+   "id": "fkvelez-fudbalski-klub-velez-i-kompanija-mrbit-potpisali-trogodisnji-ugovor-o-saradnji",
+   "club": "fk",
+   "kind": "klub",
+   "date": "2026-12-01",
+   "title": "Fudbalski klub Velež i kompanija MrBit potpisali trogodišnji ugovor o saradnji",
+   "summary": "",
+   "url": "https://fkvelez.ba/fudbalski-klub-velez-i-kompanija-mrbit-potpisali-trogodisnji-ugovor-o-saradnji/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-02T11:00:38Z"
+  },
   {
    "id": "fkvelez-najava-rodjeni-putuju-na-kosevo-po-novi-pozitivan-rezultat",
    "club": "fk",
