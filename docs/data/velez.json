@@ -2,11 +2,33 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-07T12:10:10Z",
-  "lastChangeText": "Nova vijest: IZVJEŠTAJ: Bez pobjednika u gradskom derbiju",
-  "lastCheck": "2026-12-07T12:10:10Z"
+  "lastChange": "2026-12-08T02:22:57Z",
+  "lastChangeText": "2 nove vijesti sa fkvelez.ba",
+  "lastCheck": "2026-12-08T02:22:57Z"
  },
  "news": [
+  {
+   "id": "fkvelez-izvjestaj-odrzana-8-redovna-skupstina-fk-velez-mostar",
+   "club": "fk",
+   "kind": "izvještaj",
+   "date": "2026-12-08",
+   "title": "IZVJEŠTAJ: ODRŽANA 8. REDOVNA SKUPŠTINA FK VELEŽ MOSTAR",
+   "summary": "",
+   "url": "https://fkvelez.ba/izvjestaj-odrzana-8-redovna-skupstina-fk-velez-mostar/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-08T02:22:57Z"
+  },
+  {
+   "id": "fkvelez-sluzbeno-saopstenje-upravni-odbor-fk-velez-mostar-podnio-kolektivnu-ostavku",
+   "club": "fk",
+   "kind": "saopštenje",
+   "date": "2026-12-07",
+   "title": "SLUŽBENO SAOPŠTENJE: Upravni odbor FK Velež Mostar podnio kolektivnu ostavku",
+   "summary": "",
+   "url": "https://fkvelez.ba/sluzbeno-saopstenje-upravni-odbor-fk-velez-mostar-podnio-kolektivnu-ostavku/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-08T02:22:57Z"
+  },
   {
    "id": "fkvelez-izvjestaj-bez-pobjednika-u-gradskom-derbiju",
    "club": "fk",
