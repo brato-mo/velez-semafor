@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-19T14:41:18Z",
-  "lastChangeText": "Nova vijest: NAJAVA: Rođeni protiv Borca zatvaraju kalendarsku godinu",
-  "lastCheck": "2026-12-20T16:14:56Z"
+  "lastChange": "2026-12-20T20:11:47Z",
+  "lastChangeText": "Nova vijest: IZVJEŠTAJ: Poraz Rođenih od ekipe Borca za kraj polusezone",
+  "lastCheck": "2026-12-20T20:11:47Z"
  },
  "news": [
+  {
+   "id": "fkvelez-izvjestaj-poraz-rodjenih-od-ekipe-borca-za-kraj-polusezone",
+   "club": "fk",
+   "kind": "izvještaj",
+   "date": "2026-12-20",
+   "title": "IZVJEŠTAJ: Poraz Rođenih od ekipe Borca za kraj polusezone",
+   "summary": "",
+   "url": "https://fkvelez.ba/izvjestaj-poraz-rodjenih-od-ekipe-borca-za-kraj-polusezone/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-20T20:11:47Z"
+  },
   {
    "id": "fkvelez-najava-rodjeni-protiv-borca-zatvaraju-kalendarsku-godinu",
    "club": "fk",
