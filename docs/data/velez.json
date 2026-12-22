@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-20T20:11:47Z",
-  "lastChangeText": "Nova vijest: IZVJEŠTAJ: Poraz Rođenih od ekipe Borca za kraj polusezone",
-  "lastCheck": "2026-12-21T09:43:05Z"
+  "lastChange": "2026-12-22T01:52:46Z",
+  "lastChangeText": "Nova vijest: SLUŽBENO: Halilović i Shhade dogovorili sporazumni raskid saradnje sa Fudbalskim klubom Velež",
+  "lastCheck": "2026-12-22T01:52:46Z"
  },
  "news": [
+  {
+   "id": "fkvelez-sluzbeno-halilovic-i-shhade-dogovorili-sporazumni-raskid-saradnje-sa-fudbalskim-klubom-velez",
+   "club": "fk",
+   "kind": "klub",
+   "date": "2026-12-21",
+   "title": "SLUŽBENO: Halilović i Shhade dogovorili sporazumni raskid saradnje sa Fudbalskim klubom Velež",
+   "summary": "",
+   "url": "https://fkvelez.ba/sluzbeno-halilovic-i-shhade-dogovorili-sporazumni-raskid-saradnje-sa-fudbalskim-klubom-velez/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-22T01:52:46Z"
+  },
   {
    "id": "fkvelez-izvjestaj-poraz-rodjenih-od-ekipe-borca-za-kraj-polusezone",
    "club": "fk",
