@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-23T15:41:29Z",
-  "lastChangeText": "Nova vijest: SLUŽBENO: Aganspahić, Vukasović i Ignatov nisu više članovi Fudbalskog kluba Velež",
-  "lastCheck": "2026-12-24T07:32:29Z"
+  "lastChange": "2026-12-25T00:50:44Z",
+  "lastChangeText": "Nova vijest: SLUŽBENO: Fudbalski klub Velež i Moonga Aluta Simba dogovorili sporazumni prekid saradnje",
+  "lastCheck": "2026-12-25T00:50:44Z"
  },
  "news": [
+  {
+   "id": "fkvelez-sluzbeno-fudbalski-klub-velez-i-moonga-aluta-simba-dogovorili-sporazumni-prekid-saradnje",
+   "club": "fk",
+   "kind": "klub",
+   "date": "2026-12-24",
+   "title": "SLUŽBENO: Fudbalski klub Velež i Moonga Aluta Simba dogovorili sporazumni prekid saradnje",
+   "summary": "",
+   "url": "https://fkvelez.ba/sluzbeno-fudbalski-klub-velez-i-moonga-aluta-simba-dogovorili-sporazumni-prekid-saradnje/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-25T00:50:44Z"
+  },
   {
    "id": "fkvelez-sluzbeno-aganspahic-vukasovic-i-ignatov-nisu-vise-clanovi-fudbalskog-kluba-velez",
    "club": "fk",
