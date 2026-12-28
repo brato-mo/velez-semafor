@@ -2,11 +2,22 @@
  "schema": 1,
  "meta": {
   "by": "automatska provjera (svakih 20 min)",
-  "lastChange": "2026-12-27T15:15:37Z",
-  "lastChangeText": "Nova vijest: ROĐENI POD LUPOM: Turbulentna polusezona i mnogo prostora za napredak",
-  "lastCheck": "2026-12-28T03:20:41Z"
+  "lastChange": "2026-12-28T11:58:21Z",
+  "lastChangeText": "Nova vijest: SLUŽBENO: Fudbalski klub Velež i Vedad Abidović dogovorili sporazumni prekid saradnje",
+  "lastCheck": "2026-12-28T11:58:21Z"
  },
  "news": [
+  {
+   "id": "fkvelez-sluzbeno-fudbalski-klub-velez-i-vedad-abidovic-dogovorili-sporazumni-prekid-saradnje",
+   "club": "fk",
+   "kind": "klub",
+   "date": "2026-12-28",
+   "title": "SLUŽBENO: Fudbalski klub Velež i Vedad Abidović dogovorili sporazumni prekid saradnje",
+   "summary": "",
+   "url": "https://fkvelez.ba/sluzbeno-fudbalski-klub-velez-i-vedad-abidovic-dogovorili-sporazumni-prekid-saradnje/",
+   "source": "fkvelez.ba",
+   "added": "2026-12-28T11:58:21Z"
+  },
   {
    "id": "fkvelez-rodjeni-pod-lupom-turbulentna-polusezona-i-mnogo-prostora-za-napredak",
    "club": "fk",
